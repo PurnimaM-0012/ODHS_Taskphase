@@ -8,7 +8,7 @@ led * l=(led *)malloc(n*sizeof(led));
 printf("enter led pin numbers:\n");
 for(int i=0;i<n;i++){
     printf("led %d:",(i+1));
-    scanf("%d",((l+i)->led_no));
+    scanf("%d",&((l+i)->led_no));
 }
 printf("enter no. of times you want to flash the led:");
 int m;
